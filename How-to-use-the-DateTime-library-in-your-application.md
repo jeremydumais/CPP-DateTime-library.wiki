@@ -1,0 +1,1 @@
+This library is using the standard library so be sure either to compile the library with the same standard library version's of your project or directly include the DateTime library project in your solution.
