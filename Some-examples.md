@@ -1,3 +1,22 @@
+## Some examples
+
+### Don't forget the namespace
+
+Note: To simplify the example code below, we will assume that you have use the
+jed_utils namespace in the source file like this:
+
+```c++
+use namespace jed_utils;
+```
+
+Otherwise if you prefer, you will have to specify the namespace on each class
+of the library like this :
+
+```c++
+jed_utils::datetime dtTest = jed_utils::datetime();
+```
+<br />
+
 ## Here are some examples
 
 ### Get the current date and time
