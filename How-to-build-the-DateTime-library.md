@@ -25,11 +25,11 @@ another project.
 <br/>
 
 ![Linux](https://img.shields.io/badge/OS-Linux-yellow?logo=linux)<br/>
-[Build the CPP-DateTime-library on Linux](https://github.com/jeremydumais/CPP-DateTime-library/wiki/Build-the-CPP-DateTime-library-on-Linux)
+[Build the CPP-DateTime-library on Linux](https://github.com/jeremydumais/CPP-DateTime-library/wiki/[Linux]%20Build-the-CPP-DateTime-library)
 
 ![Windows](https://img.shields.io/badge/OS-Windows-blue?logo=windows)<br/>
-[Build the CPP-DateTime-library on Windows](https://github.com/jeremydumais/CPP-DateTime-library/wiki/Build-the-CPP-DateTime-library-on-Windows)
+[Build the CPP-DateTime-library on Windows](https://github.com/jeremydumais/CPP-DateTime-library/wiki/[Windows]%20Build-the-CPP-DateTime-library)
 
 ![macOS](https://img.shields.io/badge/OS-macOS-lightgrey?logo=apple)<br/>
-[Build the CPP-DateTime-library on macOS](https://github.com/jeremydumais/CPP-DateTime-library/wiki/Build-the-CPP-DateTime-library-on-macOS)
+[Build the CPP-DateTime-library on macOS](https://github.com/jeremydumais/CPP-DateTime-library/wiki/[macOS]%20Build-the-CPP-DateTime-library)
 
